@@ -45,25 +45,6 @@ When I'm not coding, you'll find me solving Sudoku puzzles, painting, or picking
 
 ---
 
-## 🚀 Projects
-
-### 📊 Exploratory Data Analysis – [Dataset Name]
-> *Python · Pandas · Matplotlib · Seaborn*
-
-Performed end-to-end EDA on a real-world dataset — cleaned messy data, engineered features, and extracted insights through 5+ visualizations. Key findings include [add 1–2 findings here].
-
-🔗 [View Project](https://github.com/frenzyp9/project-repo)
-
----
-
-### 🤖 ML Prediction Model – [What You're Predicting]
-> *Python · Scikit-learn · Pandas*
-
-Built and compared 3 machine learning models (Linear Regression, Decision Tree, Random Forest) to predict [target]. Achieved [X]% accuracy with the best model. Includes feature engineering and model evaluation.
-
-🔗 [View Project](https://github.com/frenzyp9/project-repo)
-
----
 
 ## 📈 GitHub Stats
 
@@ -80,7 +61,7 @@ Built and compared 3 machine learning models (Linear Regression, Decision Tree, 
 <p>
   <a href="https://www.linkedin.com/in/prachi0109"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   &nbsp;
-  <a href="mailto:prachi0109@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:prachimittal0109@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
